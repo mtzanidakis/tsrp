@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	github.com/caarlos0/env/v11 v11.4.2
-	tailscale.com v1.106.4
+	tailscale.com v1.106.5
 )
 
 require (
